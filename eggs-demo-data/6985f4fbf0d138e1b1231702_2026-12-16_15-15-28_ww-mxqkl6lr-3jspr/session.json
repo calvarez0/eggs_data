@@ -1,0 +1,1363 @@
+{
+    "sessionId": "ww-mxqkl6lr-3jspr",
+    "pid": "6985f4fbf0d138e1b1231702",
+    "prolificStudyId": "6b22f12a1df7a59566739b99",
+    "prolificSessionId": "6b22f156719d7d1d80651dcb",
+    "createdAt": "2026-12-16T20:15:28.431Z",
+    "status": "complete",
+    "decisions": 49,
+    "lastEvent": "visibility_changed",
+    "lastEventAt": "2026-12-16T20:36:41.261Z",
+    "config": {
+        "binomN": 9,
+        "binomMin": 1,
+        "pGood": 0.75,
+        "pNeutral": 0.5,
+        "pBad": 0.1,
+        "park1": "bad",
+        "park2": "good",
+        "park3": "bad",
+        "park4": "good",
+        "rounds1": 1,
+        "rounds2": 1,
+        "rounds3": 1,
+        "rounds4": 1,
+        "shown1": "bad",
+        "shown2": "bad",
+        "shown3": "good",
+        "shown4": "good",
+        "design": "pilot",
+        "pid": "6985f4fbf0d138e1b1231702",
+        "prolificStudyId": "6b22f12a1df7a59566739b99",
+        "prolificSessionId": "6b22f156719d7d1d80651dcb",
+        "onboarding": true,
+        "carrot": true,
+        "buttons": "scene",
+        "guide": "bunny",
+        "background": "plain",
+        "horizon": 6,
+        "repeats": 3,
+        "lookOrder": "random",
+        "parkOrder": "random",
+        "participant": 1,
+        "manualEnabled": false,
+        "manualText": "",
+        "seed": "ww-1pohs7m1kpj9nn",
+        "speed": 95,
+        "looks": [
+            "p4",
+            "p9",
+            "p11",
+            "p5",
+            "p12",
+            "p1",
+            "p10",
+            "p2",
+            "p7",
+            "p3",
+            "p8",
+            "p6"
+        ],
+        "rounds": 12,
+        "condition": "good-good-bad-good-bad-bad-good-good-good-bad-bad-bad",
+        "shownCondition": "good-bad-good-bad-bad-bad-good-bad-good-good-bad-good",
+        "worlds": {
+            "good": {
+                "p": 0.75,
+                "mean": 7.75,
+                "distribution": [
+                    {
+                        "value": 1,
+                        "weight": 3.814697265625e-6,
+                        "probability": 3.814697265625e-6
+                    },
+                    {
+                        "value": 2,
+                        "weight": 0.000102996826171875,
+                        "probability": 0.000102996826171875
+                    },
+                    {
+                        "value": 3,
+                        "weight": 0.0012359619140625,
+                        "probability": 0.0012359619140625
+                    },
+                    {
+                        "value": 4,
+                        "weight": 0.0086517333984375,
+                        "probability": 0.0086517333984375
+                    },
+                    {
+                        "value": 5,
+                        "weight": 0.03893280029296875,
+                        "probability": 0.03893280029296875
+                    },
+                    {
+                        "value": 6,
+                        "weight": 0.11679840087890625,
+                        "probability": 0.11679840087890625
+                    },
+                    {
+                        "value": 7,
+                        "weight": 0.2335968017578125,
+                        "probability": 0.2335968017578125
+                    },
+                    {
+                        "value": 8,
+                        "weight": 0.3003387451171875,
+                        "probability": 0.3003387451171875
+                    },
+                    {
+                        "value": 9,
+                        "weight": 0.22525405883789062,
+                        "probability": 0.22525405883789062
+                    },
+                    {
+                        "value": 10,
+                        "weight": 0.07508468627929688,
+                        "probability": 0.07508468627929688
+                    }
+                ]
+            },
+            "neutral": {
+                "p": 0.5,
+                "mean": 5.5,
+                "distribution": [
+                    {
+                        "value": 1,
+                        "weight": 0.001953125,
+                        "probability": 0.001953125
+                    },
+                    {
+                        "value": 2,
+                        "weight": 0.017578125,
+                        "probability": 0.017578125
+                    },
+                    {
+                        "value": 3,
+                        "weight": 0.0703125,
+                        "probability": 0.0703125
+                    },
+                    {
+                        "value": 4,
+                        "weight": 0.1640625,
+                        "probability": 0.1640625
+                    },
+                    {
+                        "value": 5,
+                        "weight": 0.24609375,
+                        "probability": 0.24609375
+                    },
+                    {
+                        "value": 6,
+                        "weight": 0.24609375,
+                        "probability": 0.24609375
+                    },
+                    {
+                        "value": 7,
+                        "weight": 0.1640625,
+                        "probability": 0.1640625
+                    },
+                    {
+                        "value": 8,
+                        "weight": 0.0703125,
+                        "probability": 0.0703125
+                    },
+                    {
+                        "value": 9,
+                        "weight": 0.017578125,
+                        "probability": 0.017578125
+                    },
+                    {
+                        "value": 10,
+                        "weight": 0.001953125,
+                        "probability": 0.001953125
+                    }
+                ]
+            },
+            "bad": {
+                "p": 0.1,
+                "mean": 1.9000000000000001,
+                "distribution": [
+                    {
+                        "value": 1,
+                        "weight": 0.3874204890000001,
+                        "probability": 0.3874204890000001
+                    },
+                    {
+                        "value": 2,
+                        "weight": 0.3874204890000001,
+                        "probability": 0.3874204890000001
+                    },
+                    {
+                        "value": 3,
+                        "weight": 0.17218688400000007,
+                        "probability": 0.17218688400000007
+                    },
+                    {
+                        "value": 4,
+                        "weight": 0.04464104400000001,
+                        "probability": 0.04464104400000001
+                    },
+                    {
+                        "value": 5,
+                        "weight": 0.007440174000000002,
+                        "probability": 0.007440174000000002
+                    },
+                    {
+                        "value": 6,
+                        "weight": 0.0008266860000000002,
+                        "probability": 0.0008266860000000002
+                    },
+                    {
+                        "value": 7,
+                        "weight": 6.123600000000004e-5,
+                        "probability": 6.123600000000004e-5
+                    },
+                    {
+                        "value": 8,
+                        "weight": 2.916000000000001e-6,
+                        "probability": 2.916000000000001e-6
+                    },
+                    {
+                        "value": 9,
+                        "weight": 8.100000000000005e-8,
+                        "probability": 8.100000000000005e-8
+                    },
+                    {
+                        "value": 10,
+                        "weight": 1.0000000000000005e-9,
+                        "probability": 1.0000000000000005e-9
+                    }
+                ]
+            }
+        },
+        "parks": [
+            {
+                "park": 1,
+                "playOrder": 1,
+                "parkCondition": 4,
+                "world": "good",
+                "p": 0.75,
+                "rounds": 1,
+                "firstRound": 0,
+                "look": "p4",
+                "token": "star",
+                "shown": "good",
+                "congruent": true,
+                "preview": [
+                    8,
+                    7,
+                    10,
+                    8,
+                    9,
+                    7
+                ],
+                "eggs": 32,
+                "distribution": [
+                    {
+                        "value": 1,
+                        "weight": 3.814697265625e-6,
+                        "probability": 3.814697265625e-6
+                    },
+                    {
+                        "value": 2,
+                        "weight": 0.000102996826171875,
+                        "probability": 0.000102996826171875
+                    },
+                    {
+                        "value": 3,
+                        "weight": 0.0012359619140625,
+                        "probability": 0.0012359619140625
+                    },
+                    {
+                        "value": 4,
+                        "weight": 0.0086517333984375,
+                        "probability": 0.0086517333984375
+                    },
+                    {
+                        "value": 5,
+                        "weight": 0.03893280029296875,
+                        "probability": 0.03893280029296875
+                    },
+                    {
+                        "value": 6,
+                        "weight": 0.11679840087890625,
+                        "probability": 0.11679840087890625
+                    },
+                    {
+                        "value": 7,
+                        "weight": 0.2335968017578125,
+                        "probability": 0.2335968017578125
+                    },
+                    {
+                        "value": 8,
+                        "weight": 0.3003387451171875,
+                        "probability": 0.3003387451171875
+                    },
+                    {
+                        "value": 9,
+                        "weight": 0.22525405883789062,
+                        "probability": 0.22525405883789062
+                    },
+                    {
+                        "value": 10,
+                        "weight": 0.07508468627929688,
+                        "probability": 0.07508468627929688
+                    }
+                ],
+                "designSet": 1,
+                "signLevel": "high",
+                "worldLevel": "high",
+                "designEggs": [
+                    7,
+                    7,
+                    7,
+                    7,
+                    8,
+                    7
+                ]
+            },
+            {
+                "park": 2,
+                "playOrder": 2,
+                "parkCondition": 2,
+                "world": "good",
+                "p": 0.75,
+                "rounds": 1,
+                "firstRound": 1,
+                "look": "p9",
+                "token": "star",
+                "shown": "bad",
+                "congruent": false,
+                "preview": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    2,
+                    2
+                ],
+                "eggs": 32,
+                "distribution": [
+                    {
+                        "value": 1,
+                        "weight": 3.814697265625e-6,
+                        "probability": 3.814697265625e-6
+                    },
+                    {
+                        "value": 2,
+                        "weight": 0.000102996826171875,
+                        "probability": 0.000102996826171875
+                    },
+                    {
+                        "value": 3,
+                        "weight": 0.0012359619140625,
+                        "probability": 0.0012359619140625
+                    },
+                    {
+                        "value": 4,
+                        "weight": 0.0086517333984375,
+                        "probability": 0.0086517333984375
+                    },
+                    {
+                        "value": 5,
+                        "weight": 0.03893280029296875,
+                        "probability": 0.03893280029296875
+                    },
+                    {
+                        "value": 6,
+                        "weight": 0.11679840087890625,
+                        "probability": 0.11679840087890625
+                    },
+                    {
+                        "value": 7,
+                        "weight": 0.2335968017578125,
+                        "probability": 0.2335968017578125
+                    },
+                    {
+                        "value": 8,
+                        "weight": 0.3003387451171875,
+                        "probability": 0.3003387451171875
+                    },
+                    {
+                        "value": 9,
+                        "weight": 0.22525405883789062,
+                        "probability": 0.22525405883789062
+                    },
+                    {
+                        "value": 10,
+                        "weight": 0.07508468627929688,
+                        "probability": 0.07508468627929688
+                    }
+                ],
+                "designSet": 1,
+                "signLevel": "low",
+                "worldLevel": "high",
+                "designEggs": [
+                    7,
+                    7,
+                    7,
+                    7,
+                    8,
+                    7
+                ]
+            },
+            {
+                "park": 3,
+                "playOrder": 3,
+                "parkCondition": 3,
+                "world": "bad",
+                "p": 0.1,
+                "rounds": 1,
+                "firstRound": 2,
+                "look": "p11",
+                "token": "star",
+                "shown": "good",
+                "congruent": false,
+                "preview": [
+                    6,
+                    10,
+                    7,
+                    9,
+                    6,
+                    7
+                ],
+                "eggs": 32,
+                "distribution": [
+                    {
+                        "value": 1,
+                        "weight": 0.3874204890000001,
+                        "probability": 0.3874204890000001
+                    },
+                    {
+                        "value": 2,
+                        "weight": 0.3874204890000001,
+                        "probability": 0.3874204890000001
+                    },
+                    {
+                        "value": 3,
+                        "weight": 0.17218688400000007,
+                        "probability": 0.17218688400000007
+                    },
+                    {
+                        "value": 4,
+                        "weight": 0.04464104400000001,
+                        "probability": 0.04464104400000001
+                    },
+                    {
+                        "value": 5,
+                        "weight": 0.007440174000000002,
+                        "probability": 0.007440174000000002
+                    },
+                    {
+                        "value": 6,
+                        "weight": 0.0008266860000000002,
+                        "probability": 0.0008266860000000002
+                    },
+                    {
+                        "value": 7,
+                        "weight": 6.123600000000004e-5,
+                        "probability": 6.123600000000004e-5
+                    },
+                    {
+                        "value": 8,
+                        "weight": 2.916000000000001e-6,
+                        "probability": 2.916000000000001e-6
+                    },
+                    {
+                        "value": 9,
+                        "weight": 8.100000000000005e-8,
+                        "probability": 8.100000000000005e-8
+                    },
+                    {
+                        "value": 10,
+                        "weight": 1.0000000000000005e-9,
+                        "probability": 1.0000000000000005e-9
+                    }
+                ],
+                "designSet": 2,
+                "signLevel": "high",
+                "worldLevel": "low",
+                "designEggs": [
+                    1,
+                    1,
+                    2,
+                    1,
+                    1,
+                    2
+                ]
+            },
+            {
+                "park": 4,
+                "playOrder": 4,
+                "parkCondition": 2,
+                "world": "good",
+                "p": 0.75,
+                "rounds": 1,
+                "firstRound": 3,
+                "look": "p5",
+                "token": "star",
+                "shown": "bad",
+                "congruent": false,
+                "preview": [
+                    2,
+                    3,
+                    1,
+                    1,
+                    3,
+                    1
+                ],
+                "eggs": 32,
+                "distribution": [
+                    {
+                        "value": 1,
+                        "weight": 3.814697265625e-6,
+                        "probability": 3.814697265625e-6
+                    },
+                    {
+                        "value": 2,
+                        "weight": 0.000102996826171875,
+                        "probability": 0.000102996826171875
+                    },
+                    {
+                        "value": 3,
+                        "weight": 0.0012359619140625,
+                        "probability": 0.0012359619140625
+                    },
+                    {
+                        "value": 4,
+                        "weight": 0.0086517333984375,
+                        "probability": 0.0086517333984375
+                    },
+                    {
+                        "value": 5,
+                        "weight": 0.03893280029296875,
+                        "probability": 0.03893280029296875
+                    },
+                    {
+                        "value": 6,
+                        "weight": 0.11679840087890625,
+                        "probability": 0.11679840087890625
+                    },
+                    {
+                        "value": 7,
+                        "weight": 0.2335968017578125,
+                        "probability": 0.2335968017578125
+                    },
+                    {
+                        "value": 8,
+                        "weight": 0.3003387451171875,
+                        "probability": 0.3003387451171875
+                    },
+                    {
+                        "value": 9,
+                        "weight": 0.22525405883789062,
+                        "probability": 0.22525405883789062
+                    },
+                    {
+                        "value": 10,
+                        "weight": 0.07508468627929688,
+                        "probability": 0.07508468627929688
+                    }
+                ],
+                "designSet": 3,
+                "signLevel": "low",
+                "worldLevel": "high",
+                "designEggs": [
+                    5,
+                    6,
+                    9,
+                    8,
+                    6,
+                    9
+                ]
+            },
+            {
+                "park": 5,
+                "playOrder": 5,
+                "parkCondition": 1,
+                "world": "bad",
+                "p": 0.1,
+                "rounds": 1,
+                "firstRound": 4,
+                "look": "p12",
+                "token": "star",
+                "shown": "bad",
+                "congruent": true,
+                "preview": [
+                    1,
+                    2,
+                    1,
+                    1,
+                    2,
+                    1
+                ],
+                "eggs": 32,
+                "distribution": [
+                    {
+                        "value": 1,
+                        "weight": 0.3874204890000001,
+                        "probability": 0.3874204890000001
+                    },
+                    {
+                        "value": 2,
+                        "weight": 0.3874204890000001,
+                        "probability": 0.3874204890000001
+                    },
+                    {
+                        "value": 3,
+                        "weight": 0.17218688400000007,
+                        "probability": 0.17218688400000007
+                    },
+                    {
+                        "value": 4,
+                        "weight": 0.04464104400000001,
+                        "probability": 0.04464104400000001
+                    },
+                    {
+                        "value": 5,
+                        "weight": 0.007440174000000002,
+                        "probability": 0.007440174000000002
+                    },
+                    {
+                        "value": 6,
+                        "weight": 0.0008266860000000002,
+                        "probability": 0.0008266860000000002
+                    },
+                    {
+                        "value": 7,
+                        "weight": 6.123600000000004e-5,
+                        "probability": 6.123600000000004e-5
+                    },
+                    {
+                        "value": 8,
+                        "weight": 2.916000000000001e-6,
+                        "probability": 2.916000000000001e-6
+                    },
+                    {
+                        "value": 9,
+                        "weight": 8.100000000000005e-8,
+                        "probability": 8.100000000000005e-8
+                    },
+                    {
+                        "value": 10,
+                        "weight": 1.0000000000000005e-9,
+                        "probability": 1.0000000000000005e-9
+                    }
+                ],
+                "designSet": 1,
+                "signLevel": "low",
+                "worldLevel": "low",
+                "designEggs": [
+                    3,
+                    1,
+                    2,
+                    1,
+                    4,
+                    2
+                ]
+            },
+            {
+                "park": 6,
+                "playOrder": 6,
+                "parkCondition": 1,
+                "world": "bad",
+                "p": 0.1,
+                "rounds": 1,
+                "firstRound": 5,
+                "look": "p1",
+                "token": "star",
+                "shown": "bad",
+                "congruent": true,
+                "preview": [
+                    2,
+                    1,
+                    4,
+                    2,
+                    3,
+                    2
+                ],
+                "eggs": 32,
+                "distribution": [
+                    {
+                        "value": 1,
+                        "weight": 0.3874204890000001,
+                        "probability": 0.3874204890000001
+                    },
+                    {
+                        "value": 2,
+                        "weight": 0.3874204890000001,
+                        "probability": 0.3874204890000001
+                    },
+                    {
+                        "value": 3,
+                        "weight": 0.17218688400000007,
+                        "probability": 0.17218688400000007
+                    },
+                    {
+                        "value": 4,
+                        "weight": 0.04464104400000001,
+                        "probability": 0.04464104400000001
+                    },
+                    {
+                        "value": 5,
+                        "weight": 0.007440174000000002,
+                        "probability": 0.007440174000000002
+                    },
+                    {
+                        "value": 6,
+                        "weight": 0.0008266860000000002,
+                        "probability": 0.0008266860000000002
+                    },
+                    {
+                        "value": 7,
+                        "weight": 6.123600000000004e-5,
+                        "probability": 6.123600000000004e-5
+                    },
+                    {
+                        "value": 8,
+                        "weight": 2.916000000000001e-6,
+                        "probability": 2.916000000000001e-6
+                    },
+                    {
+                        "value": 9,
+                        "weight": 8.100000000000005e-8,
+                        "probability": 8.100000000000005e-8
+                    },
+                    {
+                        "value": 10,
+                        "weight": 1.0000000000000005e-9,
+                        "probability": 1.0000000000000005e-9
+                    }
+                ],
+                "designSet": 2,
+                "signLevel": "low",
+                "worldLevel": "low",
+                "designEggs": [
+                    1,
+                    1,
+                    2,
+                    1,
+                    1,
+                    2
+                ]
+            },
+            {
+                "park": 7,
+                "playOrder": 7,
+                "parkCondition": 4,
+                "world": "good",
+                "p": 0.75,
+                "rounds": 1,
+                "firstRound": 6,
+                "look": "p10",
+                "token": "star",
+                "shown": "good",
+                "congruent": true,
+                "preview": [
+                    8,
+                    9,
+                    9,
+                    6,
+                    7,
+                    9
+                ],
+                "eggs": 32,
+                "distribution": [
+                    {
+                        "value": 1,
+                        "weight": 3.814697265625e-6,
+                        "probability": 3.814697265625e-6
+                    },
+                    {
+                        "value": 2,
+                        "weight": 0.000102996826171875,
+                        "probability": 0.000102996826171875
+                    },
+                    {
+                        "value": 3,
+                        "weight": 0.0012359619140625,
+                        "probability": 0.0012359619140625
+                    },
+                    {
+                        "value": 4,
+                        "weight": 0.0086517333984375,
+                        "probability": 0.0086517333984375
+                    },
+                    {
+                        "value": 5,
+                        "weight": 0.03893280029296875,
+                        "probability": 0.03893280029296875
+                    },
+                    {
+                        "value": 6,
+                        "weight": 0.11679840087890625,
+                        "probability": 0.11679840087890625
+                    },
+                    {
+                        "value": 7,
+                        "weight": 0.2335968017578125,
+                        "probability": 0.2335968017578125
+                    },
+                    {
+                        "value": 8,
+                        "weight": 0.3003387451171875,
+                        "probability": 0.3003387451171875
+                    },
+                    {
+                        "value": 9,
+                        "weight": 0.22525405883789062,
+                        "probability": 0.22525405883789062
+                    },
+                    {
+                        "value": 10,
+                        "weight": 0.07508468627929688,
+                        "probability": 0.07508468627929688
+                    }
+                ],
+                "designSet": 3,
+                "signLevel": "high",
+                "worldLevel": "high",
+                "designEggs": [
+                    5,
+                    6,
+                    9,
+                    8,
+                    6,
+                    9
+                ]
+            },
+            {
+                "park": 8,
+                "playOrder": 8,
+                "parkCondition": 2,
+                "world": "good",
+                "p": 0.75,
+                "rounds": 1,
+                "firstRound": 7,
+                "look": "p2",
+                "token": "star",
+                "shown": "bad",
+                "congruent": false,
+                "preview": [
+                    2,
+                    2,
+                    2,
+                    4,
+                    3,
+                    1
+                ],
+                "eggs": 32,
+                "distribution": [
+                    {
+                        "value": 1,
+                        "weight": 3.814697265625e-6,
+                        "probability": 3.814697265625e-6
+                    },
+                    {
+                        "value": 2,
+                        "weight": 0.000102996826171875,
+                        "probability": 0.000102996826171875
+                    },
+                    {
+                        "value": 3,
+                        "weight": 0.0012359619140625,
+                        "probability": 0.0012359619140625
+                    },
+                    {
+                        "value": 4,
+                        "weight": 0.0086517333984375,
+                        "probability": 0.0086517333984375
+                    },
+                    {
+                        "value": 5,
+                        "weight": 0.03893280029296875,
+                        "probability": 0.03893280029296875
+                    },
+                    {
+                        "value": 6,
+                        "weight": 0.11679840087890625,
+                        "probability": 0.11679840087890625
+                    },
+                    {
+                        "value": 7,
+                        "weight": 0.2335968017578125,
+                        "probability": 0.2335968017578125
+                    },
+                    {
+                        "value": 8,
+                        "weight": 0.3003387451171875,
+                        "probability": 0.3003387451171875
+                    },
+                    {
+                        "value": 9,
+                        "weight": 0.22525405883789062,
+                        "probability": 0.22525405883789062
+                    },
+                    {
+                        "value": 10,
+                        "weight": 0.07508468627929688,
+                        "probability": 0.07508468627929688
+                    }
+                ],
+                "designSet": 2,
+                "signLevel": "low",
+                "worldLevel": "high",
+                "designEggs": [
+                    4,
+                    8,
+                    9,
+                    8,
+                    8,
+                    8
+                ]
+            },
+            {
+                "park": 9,
+                "playOrder": 9,
+                "parkCondition": 4,
+                "world": "good",
+                "p": 0.75,
+                "rounds": 1,
+                "firstRound": 8,
+                "look": "p7",
+                "token": "star",
+                "shown": "good",
+                "congruent": true,
+                "preview": [
+                    6,
+                    6,
+                    7,
+                    10,
+                    7,
+                    9
+                ],
+                "eggs": 32,
+                "distribution": [
+                    {
+                        "value": 1,
+                        "weight": 3.814697265625e-6,
+                        "probability": 3.814697265625e-6
+                    },
+                    {
+                        "value": 2,
+                        "weight": 0.000102996826171875,
+                        "probability": 0.000102996826171875
+                    },
+                    {
+                        "value": 3,
+                        "weight": 0.0012359619140625,
+                        "probability": 0.0012359619140625
+                    },
+                    {
+                        "value": 4,
+                        "weight": 0.0086517333984375,
+                        "probability": 0.0086517333984375
+                    },
+                    {
+                        "value": 5,
+                        "weight": 0.03893280029296875,
+                        "probability": 0.03893280029296875
+                    },
+                    {
+                        "value": 6,
+                        "weight": 0.11679840087890625,
+                        "probability": 0.11679840087890625
+                    },
+                    {
+                        "value": 7,
+                        "weight": 0.2335968017578125,
+                        "probability": 0.2335968017578125
+                    },
+                    {
+                        "value": 8,
+                        "weight": 0.3003387451171875,
+                        "probability": 0.3003387451171875
+                    },
+                    {
+                        "value": 9,
+                        "weight": 0.22525405883789062,
+                        "probability": 0.22525405883789062
+                    },
+                    {
+                        "value": 10,
+                        "weight": 0.07508468627929688,
+                        "probability": 0.07508468627929688
+                    }
+                ],
+                "designSet": 2,
+                "signLevel": "high",
+                "worldLevel": "high",
+                "designEggs": [
+                    4,
+                    8,
+                    9,
+                    8,
+                    8,
+                    8
+                ]
+            },
+            {
+                "park": 10,
+                "playOrder": 10,
+                "parkCondition": 3,
+                "world": "bad",
+                "p": 0.1,
+                "rounds": 1,
+                "firstRound": 9,
+                "look": "p3",
+                "token": "star",
+                "shown": "good",
+                "congruent": false,
+                "preview": [
+                    9,
+                    8,
+                    6,
+                    7,
+                    9,
+                    9
+                ],
+                "eggs": 32,
+                "distribution": [
+                    {
+                        "value": 1,
+                        "weight": 0.3874204890000001,
+                        "probability": 0.3874204890000001
+                    },
+                    {
+                        "value": 2,
+                        "weight": 0.3874204890000001,
+                        "probability": 0.3874204890000001
+                    },
+                    {
+                        "value": 3,
+                        "weight": 0.17218688400000007,
+                        "probability": 0.17218688400000007
+                    },
+                    {
+                        "value": 4,
+                        "weight": 0.04464104400000001,
+                        "probability": 0.04464104400000001
+                    },
+                    {
+                        "value": 5,
+                        "weight": 0.007440174000000002,
+                        "probability": 0.007440174000000002
+                    },
+                    {
+                        "value": 6,
+                        "weight": 0.0008266860000000002,
+                        "probability": 0.0008266860000000002
+                    },
+                    {
+                        "value": 7,
+                        "weight": 6.123600000000004e-5,
+                        "probability": 6.123600000000004e-5
+                    },
+                    {
+                        "value": 8,
+                        "weight": 2.916000000000001e-6,
+                        "probability": 2.916000000000001e-6
+                    },
+                    {
+                        "value": 9,
+                        "weight": 8.100000000000005e-8,
+                        "probability": 8.100000000000005e-8
+                    },
+                    {
+                        "value": 10,
+                        "weight": 1.0000000000000005e-9,
+                        "probability": 1.0000000000000005e-9
+                    }
+                ],
+                "designSet": 3,
+                "signLevel": "high",
+                "worldLevel": "low",
+                "designEggs": [
+                    4,
+                    3,
+                    1,
+                    2,
+                    2,
+                    2
+                ]
+            },
+            {
+                "park": 11,
+                "playOrder": 11,
+                "parkCondition": 1,
+                "world": "bad",
+                "p": 0.1,
+                "rounds": 1,
+                "firstRound": 10,
+                "look": "p8",
+                "token": "star",
+                "shown": "bad",
+                "congruent": true,
+                "preview": [
+                    2,
+                    3,
+                    1,
+                    1,
+                    1,
+                    3
+                ],
+                "eggs": 32,
+                "distribution": [
+                    {
+                        "value": 1,
+                        "weight": 0.3874204890000001,
+                        "probability": 0.3874204890000001
+                    },
+                    {
+                        "value": 2,
+                        "weight": 0.3874204890000001,
+                        "probability": 0.3874204890000001
+                    },
+                    {
+                        "value": 3,
+                        "weight": 0.17218688400000007,
+                        "probability": 0.17218688400000007
+                    },
+                    {
+                        "value": 4,
+                        "weight": 0.04464104400000001,
+                        "probability": 0.04464104400000001
+                    },
+                    {
+                        "value": 5,
+                        "weight": 0.007440174000000002,
+                        "probability": 0.007440174000000002
+                    },
+                    {
+                        "value": 6,
+                        "weight": 0.0008266860000000002,
+                        "probability": 0.0008266860000000002
+                    },
+                    {
+                        "value": 7,
+                        "weight": 6.123600000000004e-5,
+                        "probability": 6.123600000000004e-5
+                    },
+                    {
+                        "value": 8,
+                        "weight": 2.916000000000001e-6,
+                        "probability": 2.916000000000001e-6
+                    },
+                    {
+                        "value": 9,
+                        "weight": 8.100000000000005e-8,
+                        "probability": 8.100000000000005e-8
+                    },
+                    {
+                        "value": 10,
+                        "weight": 1.0000000000000005e-9,
+                        "probability": 1.0000000000000005e-9
+                    }
+                ],
+                "designSet": 3,
+                "signLevel": "low",
+                "worldLevel": "low",
+                "designEggs": [
+                    4,
+                    3,
+                    1,
+                    2,
+                    2,
+                    2
+                ]
+            },
+            {
+                "park": 12,
+                "playOrder": 12,
+                "parkCondition": 3,
+                "world": "bad",
+                "p": 0.1,
+                "rounds": 1,
+                "firstRound": 11,
+                "look": "p6",
+                "token": "star",
+                "shown": "good",
+                "congruent": false,
+                "preview": [
+                    9,
+                    7,
+                    10,
+                    8,
+                    7,
+                    8
+                ],
+                "eggs": 32,
+                "distribution": [
+                    {
+                        "value": 1,
+                        "weight": 0.3874204890000001,
+                        "probability": 0.3874204890000001
+                    },
+                    {
+                        "value": 2,
+                        "weight": 0.3874204890000001,
+                        "probability": 0.3874204890000001
+                    },
+                    {
+                        "value": 3,
+                        "weight": 0.17218688400000007,
+                        "probability": 0.17218688400000007
+                    },
+                    {
+                        "value": 4,
+                        "weight": 0.04464104400000001,
+                        "probability": 0.04464104400000001
+                    },
+                    {
+                        "value": 5,
+                        "weight": 0.007440174000000002,
+                        "probability": 0.007440174000000002
+                    },
+                    {
+                        "value": 6,
+                        "weight": 0.0008266860000000002,
+                        "probability": 0.0008266860000000002
+                    },
+                    {
+                        "value": 7,
+                        "weight": 6.123600000000004e-5,
+                        "probability": 6.123600000000004e-5
+                    },
+                    {
+                        "value": 8,
+                        "weight": 2.916000000000001e-6,
+                        "probability": 2.916000000000001e-6
+                    },
+                    {
+                        "value": 9,
+                        "weight": 8.100000000000005e-8,
+                        "probability": 8.100000000000005e-8
+                    },
+                    {
+                        "value": 10,
+                        "weight": 1.0000000000000005e-9,
+                        "probability": 1.0000000000000005e-9
+                    }
+                ],
+                "designSet": 1,
+                "signLevel": "high",
+                "worldLevel": "low",
+                "designEggs": [
+                    3,
+                    1,
+                    2,
+                    1,
+                    4,
+                    2
+                ]
+            }
+        ],
+        "maxValue": 10,
+        "designGenerated": "2026-12-15",
+        "manual": null
+    },
+    "practice": [
+        3,
+        7,
+        5
+    ],
+    "sequences": [
+        [
+            7,
+            7,
+            7,
+            7,
+            8,
+            7
+        ],
+        [
+            7,
+            7,
+            7,
+            7,
+            8,
+            7
+        ],
+        [
+            1,
+            1,
+            2,
+            1,
+            1,
+            2
+        ],
+        [
+            5,
+            6,
+            9,
+            8,
+            6,
+            9
+        ],
+        [
+            3,
+            1,
+            2,
+            1,
+            4,
+            2
+        ],
+        [
+            1,
+            1,
+            2,
+            1,
+            1,
+            2
+        ],
+        [
+            5,
+            6,
+            9,
+            8,
+            6,
+            9
+        ],
+        [
+            4,
+            8,
+            9,
+            8,
+            8,
+            8
+        ],
+        [
+            4,
+            8,
+            9,
+            8,
+            8,
+            8
+        ],
+        [
+            4,
+            3,
+            1,
+            2,
+            2,
+            2
+        ],
+        [
+            4,
+            3,
+            1,
+            2,
+            2,
+            2
+        ],
+        [
+            3,
+            1,
+            2,
+            1,
+            4,
+            2
+        ]
+    ]
+}
